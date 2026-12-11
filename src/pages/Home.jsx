@@ -145,7 +145,7 @@ function Home() {
       {/* CAREERS */}
       <div>
         <h1>Careers</h1>
-        <a href="mailto:">email us maybe</a>
+        <a href="mailto:">Email maybe</a>
       </div>
 
       <script>{"alert('welcome!')"}</script>
@@ -169,4 +169,4 @@ export default Home;
 // 10. Copy/pasted blocks instead of .map(); fake testimonials
 // 11. Deprecated tags: marquee, blink, font, center, table layout
 // 12. alert()/confirm() for UX; keyword-stuffed SEO text
-// -----------------------------------------------------------
+// --------------------------------------------------------------///
